@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Training outputs (keep the deployed weights below)
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/yolov8s_archaeology2/
+runs/detect/yolov8s_archaeology2/*
+!runs/detect/yolov8s_archaeology2/weights/
+runs/detect/yolov8s_archaeology2/weights/*
+!runs/detect/yolov8s_archaeology2/weights/best.pt
